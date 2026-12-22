@@ -82,3 +82,8 @@ Randevular ve fiyatlar, ilk çalıştırmada oluşan `veri/` klasöründe TSV do
 - Yayına hazır bir sistem değildir: HTTPS ve giriş denemesi sınırı yoktur, aynı anda tek yönetici oturumu açık kalır.
 - Müşteriler randevularını siteden iptal edemez; iptal işlemi panelden yapılır.
 - Sitedeki adres, telefon ve yorumlar örnek içeriktir.
+
+## Geliştirenler
+
+- Dilge Yüce
+- Esmanur Arslan
