@@ -5,8 +5,9 @@ import java.util.*;
 
 /** Yönetici paneli: giriş, randevu yönetimi, arama, istatistik, fiyat güncelleme. */
 public class Panel {
-    private static final String KULLANICI = "admin";
-    private static final String SIFRE = "aura123";
+    // Ortam değişkeniyle değiştirilebilir; yoksa yerel deneme değerleri geçerlidir.
+    private static final String KULLANICI = System.getenv().getOrDefault("AURA_KULLANICI", "admin");
+    private static final String SIFRE = System.getenv().getOrDefault("AURA_SIFRE", "aura123");
     private final Depo depo;
     private String oturum;
 
