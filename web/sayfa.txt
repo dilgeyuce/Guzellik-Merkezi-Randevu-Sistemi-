@@ -60,9 +60,7 @@
 <section class="sec" id="yorumlar">
   <p class="tag">Müşterilerimiz anlatıyor</p><h2 class="t">Yorumlar</h2>
   <div class="rev-wrap" aria-live="polite">
-    <blockquote class="rev on"><p>“Kaşlarım yıllardır ilk kez yüzüme bu kadar yakıştı. İşlem öncesi her şeyi tek tek anlattılar, hiç tedirgin olmadım.”</p><footer>Elif K. · Microblading</footer>
-<button class="fab" id="yukari" aria-label="Sayfanın başına dön">↑</button>
-<a class="fab wa" href="https://wa.me/902120000000" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">✆</a></blockquote>
+    <blockquote class="rev on"><p>“Kaşlarım yıllardır ilk kez yüzüme bu kadar yakıştı. İşlem öncesi her şeyi tek tek anlattılar, hiç tedirgin olmadım.”</p><footer>Elif K. · Microblading</footer></blockquote>
     <blockquote class="rev"><p>“Cildim ilk seanstan sonra fark edilir şekilde yumuşadı. Ürünleri neden seçtiklerini de açıkladılar.”</p><footer>Selin A. · Cilt bakımı</footer></blockquote>
     <blockquote class="rev"><p>“Üç haftadır tırnaklarım ilk günkü gibi duruyor. Salon tertemiz, randevu saatine de tam uydular.”</p><footer>Merve D. · Protez tırnak</footer></blockquote>
     <div class="rev-nav"><button class="ib" id="onc" aria-label="Önceki yorum">‹</button><div class="dots" id="dots"></div><button class="ib" id="son" aria-label="Sonraki yorum">›</button></div>
@@ -76,7 +74,7 @@
   <div class="faq">
     <details><summary>Microblading acıtır mı?</summary><p>İşlemden önce uyguladığımız uyuşturucu krem sayesinde çoğu müşterimiz yalnızca hafif bir tırmalama hissi tarif ediyor.</p></details>
     <details><summary>Randevuma geç kalırsam ne olur?</summary><p>15 dakikaya kadar gecikmelerde işlem süresini kısaltarak devam ederiz. Daha uzun gecikmelerde sizi yeni bir saate alırız.</p></details>
-    <details><summary>Randevumu nasıl iptal ederim?</summary><p>Randevu listenizdeki İptal düğmesini kullanabilir veya bizi arayabilirsiniz.</p></details>
+    <details><summary>Randevumu nasıl iptal ederim?</summary><p>Bizi arayarak veya WhatsApp üzerinden yazarak randevunuzu iptal edebilirsiniz.</p></details>
     <details><summary>Hangi ödeme yöntemlerini kabul ediyorsunuz?</summary><p>Nakit ve kredi kartı ile ödeme alıyoruz.</p></details>
     <details><summary>İşlemden sonra nelere dikkat etmeliyim?</summary><p>Her işlem sonrası size yazılı bakım önerileri veriyoruz. Microblading sonrası ilk günlerde kaşlarınızı ıslatmamanız gerekir.</p></details>
   </div>
@@ -91,5 +89,7 @@
   </div>
 </section></div>
 
+<button class="fab" id="yukari" aria-label="Sayfanın başına dön">↑</button>
+<a class="fab wa" href="https://wa.me/902120000000" target="_blank" rel="noopener" aria-label="WhatsApp ile yazın">✆</a>
 <footer><div class="logo">Aura</div><p>Güzelliğinizin ışığı · © 2026 AURA Güzellik Merkezi. Tüm hakları saklıdır.</p></footer>
 
