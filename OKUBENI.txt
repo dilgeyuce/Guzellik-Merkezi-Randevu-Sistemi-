@@ -1,7 +1,0 @@
-AURA Güzellik Merkezi (Java 17 veya üstü)
-Bu klasörde terminal açın:
-  javac -encoding UTF-8 *.java
-  java -Dfile.encoding=UTF-8 Main
-Site:  http://localhost:8080/index.java
-Panel: http://localhost:8080/admin.java   (admin / aura123)
-Kayıtlar "veri" klasöründe tutulur.
