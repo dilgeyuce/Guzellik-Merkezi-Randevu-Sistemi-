@@ -1,0 +1,15 @@
+# Derleme çıktıları
+*.class
+out/
+target/
+
+# Randevu ve fiyat kayıtları (kişisel veri içerir)
+veri/
+
+# Editör ve işletim sistemi dosyaları
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+desktop.ini
