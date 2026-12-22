@@ -13,7 +13,7 @@ public class Site {
 
     public void anaSayfa(HttpExchange x) throws IOException {
         Map<String, String> q = Main.form(x);
-        String govde = Files.readString(Path.of("web", "sayfa.txt"));
+        String govde = Files.readString(Path.of("web", "sayfa.html"));
         int i = 0;
         for (int fiyat : depo.fiyatlar().values()) govde = govde.replace("{{F" + i++ + "}}", "" + fiyat);
         govde = govde.replace("{{RANDEVU}}", randevuBolumu(q));

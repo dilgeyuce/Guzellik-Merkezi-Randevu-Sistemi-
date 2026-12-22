@@ -73,7 +73,7 @@ AURA_KULLANICI=yonetici AURA_SIFRE=guclu-bir-sifre java -Dfile.encoding=UTF-8 Ma
 | `Panel.java` | Yönetici girişi ve paneli |
 | `Depo.java` | Randevu kuralları, dosyaya okuma ve yazma |
 | `Randevu.java` | Tek bir randevu kaydı |
-| `web/` | Sayfa içeriği, stil ve tarayıcı betiği |
+| `web/` | Sayfa içeriği, stil, tarayıcı betiği ve fotoğraflar |
 
 Randevular ve fiyatlar, ilk çalıştırmada oluşan `veri/` klasöründe TSV dosyalarında tutulur. Müşteri adı ve telefonu içerdiği için bu klasör `.gitignore` ile depo dışında bırakılmıştır.
 

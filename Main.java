@@ -14,14 +14,19 @@ public class Main {
         HttpServer sunucu = HttpServer.create(new InetSocketAddress("127.0.0.1", 8080), 0);
         sunucu.createContext("/", x -> {
             try {
-                switch (x.getRequestURI().getPath()) {
+                String yol = x.getRequestURI().getPath();
+                switch (yol) {
                     case "/" -> yonlendir(x, "/index.java");
                     case "/index.java" -> site.anaSayfa(x);
                     case "/randevu.java" -> site.randevuAl(x);
                     case "/admin.java" -> panel.goster(x);
                     case "/stil.css" -> gonder(x, 200, "text/css", Files.readString(Path.of("web", "stil.css")));
                     case "/betik.js" -> gonder(x, 200, "text/javascript", Files.readString(Path.of("web", "betik.js")));
-                    default -> gonder(x, 404, "text/plain", "Sayfa bulunamadı");
+                    default -> {
+                        Path resim = Path.of("web", yol.matches("/resim/[a-z-]+\\.jpg") ? yol.substring(1) : "yok");
+                        if (Files.exists(resim)) gonder(x, 200, "image/jpeg", Files.readAllBytes(resim));
+                        else gonder(x, 404, "text/plain", "Sayfa bulunamadı");
+                    }
                 }
             } catch (Exception e) {
                 e.printStackTrace();
@@ -36,8 +41,11 @@ public class Main {
     }
 
     static void gonder(HttpExchange x, int kod, String tur, String metin) throws IOException {
-        byte[] b = metin.getBytes(StandardCharsets.UTF_8);
-        x.getResponseHeaders().set("Content-Type", tur + "; charset=utf-8");
+        gonder(x, kod, tur + "; charset=utf-8", metin.getBytes(StandardCharsets.UTF_8));
+    }
+
+    static void gonder(HttpExchange x, int kod, String tur, byte[] b) throws IOException {
+        x.getResponseHeaders().set("Content-Type", tur);
         x.sendResponseHeaders(kod, b.length);
         x.getResponseBody().write(b);
     }
